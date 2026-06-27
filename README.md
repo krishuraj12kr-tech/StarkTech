@@ -1,2 +1,3 @@
 # StarkTech
-this is my first project
+this is my first project.
+Author - Krishu Raj
